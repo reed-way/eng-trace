@@ -15,6 +15,9 @@
 ## Ending
 结束用语
 
+## Function
+用途、功能
+
 ## Hoping
 希望/愿/祝 ...
 
