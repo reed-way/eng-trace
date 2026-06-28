@@ -6,6 +6,9 @@
 ## Assuming
 如果/假如 ... 就会 ...
 
+## Background
+携带背景信息
+
 ## Contrasting
 对比两件事物
 
