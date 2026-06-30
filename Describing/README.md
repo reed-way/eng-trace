@@ -33,6 +33,9 @@
 ## Maximizing
 强化描述
 
+## Purposive
+表明目的
+
 ## Reviewing
 过去该有的样子
 
