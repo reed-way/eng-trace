@@ -9,6 +9,9 @@
 ## Emphasis
 > 用于增强语气
 
+## Explanations
+> 进一步描述
+
 ## Probability
 > 附加表达程度
 
