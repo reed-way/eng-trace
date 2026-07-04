@@ -1,4 +1,4 @@
-# Inquiring / Decorations
+# Inquiring / Details
 
 询问主体句子以外但是相关的信息，进一步了解详情
 - `AvB` 一个主句，A 发出动作 v 作用于 B
