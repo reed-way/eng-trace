@@ -36,6 +36,9 @@
 ## Purposive
 表明目的
 
+## Regulars
+常规句子模式
+
 ## Reviewing
 过去该有的样子
 
@@ -44,9 +47,6 @@
 
 ## Stating
 事实的存在
-
-## Transitioning
-关联动作（过渡）
 
 ## Wishing
 想/本想 ... 就不会（当前事实并不是如此）
